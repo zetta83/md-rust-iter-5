@@ -1,0 +1,332 @@
+   Compiling compiler_builtins v0.1.160 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/compiler-builtins/compiler-builtins)
+   Compiling core v0.0.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/core)
+   Compiling libc v0.2.185
+   Compiling object v0.37.3
+   Compiling std v0.0.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/std)
+   Compiling test v0.0.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/test)
+   Compiling crossbeam-utils v0.8.21
+   Compiling serde_core v1.0.228
+   Compiling zerocopy v0.8.31
+   Compiling serde v1.0.228
+   Compiling num-traits v0.2.19
+   Compiling libc v0.2.178
+   Compiling serde_json v1.0.145
+   Compiling rayon-core v1.13.0
+   Compiling rustc-std-workspace-core v1.99.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/rustc-std-workspace-core)
+   Compiling alloc v0.0.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/alloc)
+   Compiling adler2 v2.0.1
+   Compiling memchr v2.7.6
+   Compiling rustc-demangle v0.1.27
+   Compiling panic_abort v0.0.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/panic_abort)
+   Compiling cfg-if v1.0.4
+   Compiling rustc-literal-escaper v0.0.8
+   Compiling unwind v0.0.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/unwind)
+   Compiling rustc-std-workspace-alloc v1.99.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/rustc-std-workspace-alloc)
+   Compiling panic_unwind v0.0.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/panic_unwind)
+   Compiling gimli v0.32.3
+   Compiling std_detect v0.1.5 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/std_detect)
+   Compiling hashbrown v0.17.1
+   Compiling miniz_oxide v0.8.9
+   Compiling addr2line v0.25.1
+   Compiling rustc-std-workspace-std v1.99.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/rustc-std-workspace-std)
+   Compiling proc_macro v0.0.0 (/Users/zetta/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/proc_macro)
+   Compiling getopts v0.2.24
+   Compiling either v1.15.0
+   Compiling plotters-backend v0.3.7
+   Compiling regex-syntax v0.8.8
+   Compiling ciborium-io v0.2.2
+   Compiling clap_lex v0.7.6
+   Compiling anstyle v1.0.13
+   Compiling ryu v1.0.20
+   Compiling itoa v1.0.15
+   Compiling plotters-svg v0.3.7
+   Compiling itertools v0.10.5
+   Compiling clap_builder v4.5.53
+   Compiling same-file v1.0.6
+   Compiling cast v0.3.0
+   Compiling walkdir v2.5.0
+   Compiling oorandom v11.1.5
+   Compiling crossbeam-epoch v0.9.18
+   Compiling once_cell v1.21.3
+   Compiling is-terminal v0.4.17
+   Compiling anes v0.1.6
+   Compiling broken-app v0.1.0 (/Users/zetta/RustroverProjects/ya_pr/iter_5/broken-app)
+   Compiling crossbeam-deque v0.8.6
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+  --> src/lib.rs:48:15
+   |
+48 |     let val = *raw;
+   |               ^^^^ dereference of raw pointer
+   |
+   = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+  --> src/lib.rs:45:1
+   |
+45 | pub unsafe fn use_after_free() -> i32 {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+   = note: `#[warn(unsafe_op_in_unsafe_fn)]` (part of `#[warn(rust_2024_compatibility)]`) on by default
+
+   Compiling plotters v0.3.7
+warning[E0133]: call to unsafe function `std::boxed::Box::<T>::from_raw` is unsafe and requires unsafe block
+  --> src/lib.rs:49:10
+   |
+49 |     drop(Box::from_raw(raw));
+   |          ^^^^^^^^^^^^^^^^^^ call to unsafe function
+   |
+   = note: consult the function's documentation for information on how to avoid undefined behavior
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+  --> src/lib.rs:50:11
+   |
+50 |     val + *raw
+   |           ^^^^ dereference of raw pointer
+   |
+   = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+   Compiling regex-automata v0.4.13
+   Compiling criterion-plot v0.5.0
+   Compiling rayon v1.11.0
+For more information about this error, try `rustc --explain E0133`.
+warning: `broken-app` (lib) generated 3 warnings (run `cargo fix --lib -p broken-app` to apply 1 suggestion)
+   Compiling half v2.7.1
+   Compiling clap v4.5.53
+   Compiling ciborium-ll v0.2.2
+   Compiling regex v1.12.2
+   Compiling ciborium v0.2.2
+   Compiling tinytemplate v1.2.1
+   Compiling criterion v0.5.1
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 15.79s
+     Running tests/integration.rs (target/aarch64-apple-darwin/debug/deps/integration-4b35c363de1a1aa5)
+
+running 1 test
+==================
+WARNING: ThreadSanitizer: data race (pid=1123)
+  Read of size 8 at 0x000104d79018 by thread T3:
+    #0 _RNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0B5_ <null> (integration-4b35c363de1a1aa5:arm64+0x100124cb8)
+    #1 _RINvNtNtCs2AO5zJbq5RY_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB1d_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012bb04)
+    #2 _RNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00B16_ <null> (integration-4b35c363de1a1aa5:arm64+0x100133314)
+    #3 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2g_ <null> (integration-4b35c363de1a1aa5:arm64+0x10013429c)
+    #4 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EuEB2N_ <null> (integration-4b35c363de1a1aa5:arm64+0x1001368ec)
+    #5 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x100136cf0)
+    #6 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwinduINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EEB2E_ <null> (integration-4b35c363de1a1aa5:arm64+0x1001365f4)
+    #7 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EuEB2z_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012e3a8)
+    #8 _RNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_0B14_ <null> (integration-4b35c363de1a1aa5:arm64+0x100132f98)
+    #9 _RNSNvYNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_once6vtableB19_ <null> (integration-4b35c363de1a1aa5:arm64+0x100139674)
+    #10 _RNvXst_NtCskl0Rq2BCHgh_5alloc5boxedINtB5_3BoxDINtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuEp6OutputuNtNtBP_6marker4SendEL_EIBJ_uE9call_onceCs2AO5zJbq5RY_3std <null> (integration-4b35c363de1a1aa5:arm64+0x10018bf38)
+    #11 _RNvNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB7_6Thread3new12thread_start <null> (integration-4b35c363de1a1aa5:arm64+0x10019f380)
+
+  Previous write of size 8 at 0x000104d79018 by thread T2:
+    #0 _RNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0B5_ <null> (integration-4b35c363de1a1aa5:arm64+0x100124d1c)
+    #1 _RINvNtNtCs2AO5zJbq5RY_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB1d_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012bb04)
+    #2 _RNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00B16_ <null> (integration-4b35c363de1a1aa5:arm64+0x100133314)
+    #3 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2g_ <null> (integration-4b35c363de1a1aa5:arm64+0x10013429c)
+    #4 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EuEB2N_ <null> (integration-4b35c363de1a1aa5:arm64+0x1001368ec)
+    #5 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x100136cf0)
+    #6 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwinduINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EEB2E_ <null> (integration-4b35c363de1a1aa5:arm64+0x1001365f4)
+    #7 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EuEB2z_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012e3a8)
+    #8 _RNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_0B14_ <null> (integration-4b35c363de1a1aa5:arm64+0x100132f98)
+    #9 _RNSNvYNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_once6vtableB19_ <null> (integration-4b35c363de1a1aa5:arm64+0x100139674)
+    #10 _RNvXst_NtCskl0Rq2BCHgh_5alloc5boxedINtB5_3BoxDINtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuEp6OutputuNtNtBP_6marker4SendEL_EIBJ_uE9call_onceCs2AO5zJbq5RY_3std <null> (integration-4b35c363de1a1aa5:arm64+0x10018bf38)
+    #11 _RNvNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB7_6Thread3new12thread_start <null> (integration-4b35c363de1a1aa5:arm64+0x10019f380)
+
+  Location is global '_RNvNtCs32BUdKNJiCG_10broken_app11concurrency7COUNTER' at 0x000104d79018 (integration-4b35c363de1a1aa5+0x100545018)
+
+  Thread T3 (tid=16142843, running) created by thread T1 at:
+    #0 pthread_create <null> (librustc-nightly_rt.tsan.dylib:arm64+0x2e5a8)
+    #1 _RNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB5_6Thread3new <null> (integration-4b35c363de1a1aa5:arm64+0x10019803c)
+    #2 _RINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB12_ <null> (integration-4b35c363de1a1aa5:arm64+0x100132c14)
+    #3 _RINvMNtNtCs2AO5zJbq5RY_3std6thread7builderNtB3_7Builder15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB1e_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012ffec)
+    #4 _RINvMNtNtCs2AO5zJbq5RY_3std6thread7builderNtB3_7Builder5spawnNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB13_ <null> (integration-4b35c363de1a1aa5:arm64+0x100130110)
+    #5 _RINvNtNtCs2AO5zJbq5RY_3std6thread9functions5spawnNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEBR_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012fea0)
+    #6 _RNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment <null> (integration-4b35c363de1a1aa5:arm64+0x100140848)
+    #7 _RNvCsiVFTNBVan6H_11integrations_17detects_data_race integration.rs:51 (integration-4b35c363de1a1aa5:arm64+0x100003210)
+    #8 _RNCNvCsiVFTNBVan6H_11integration17detects_data_race0B3_ integration.rs:49 (integration-4b35c363de1a1aa5:arm64+0x100002c50)
+    #9 _RNvYNCNvCsiVFTNBVan6H_11integration17detects_data_race0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_onceB6_ function.rs:250 (integration-4b35c363de1a1aa5:arm64+0x100001748)
+    #10 _RNvYFEINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEINtNtNtB9_3ops8function6FnOnceuE9call_onceCsa8tHQQqxeSV_4test <null> (integration-4b35c363de1a1aa5:arm64+0x1000e3664)
+    #11 _RINvCsa8tHQQqxeSV_4test28___rust_begin_short_backtraceINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEFEBQ_EB2_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000252c4)
+    #12 _RNvMs2_NtCsa8tHQQqxeSV_4test5typesNtB5_12RunnableTest3run <null> (integration-4b35c363de1a1aa5:arm64+0x1000f6998)
+    #13 _RNCNvCsa8tHQQqxeSV_4test19run_test_in_process0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002bc8c)
+    #14 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtNtB9_3ops8function6FnOnceuE9call_onceB1d_ <null> (integration-4b35c363de1a1aa5:arm64+0x100073874)
+    #15 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtB11_6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEEB1Z_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b6768)
+    #16 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x1000c1dd8)
+    #17 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwindINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEINtNtNtBP_5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EEB2P_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b59c8)
+    #18 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtBN_6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEEB1L_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000e63a8)
+    #19 _RNvCsa8tHQQqxeSV_4test19run_test_in_process <null> (integration-4b35c363de1a1aa5:arm64+0x10002dafc)
+    #20 _RNCNvCsa8tHQQqxeSV_4test8run_test0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002c8a4)
+    #21 _RNCNvCsa8tHQQqxeSV_4test8run_tests_0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002cc7c)
+    #22 _RINvNtNtCs2AO5zJbq5RY_3std3sys9backtrace28___rust_begin_short_backtraceNCNvCsa8tHQQqxeSV_4test8run_tests_0uEB1b_ <null> (integration-4b35c363de1a1aa5:arm64+0x100037d3c)
+    #23 _RNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00B14_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000dcbd4)
+    #24 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2e_ <null> (integration-4b35c363de1a1aa5:arm64+0x100073804)
+    #25 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EuEB2L_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b6650)
+    #26 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x1000c1dd8)
+    #27 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwinduINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EEB2C_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b5bb4)
+    #28 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EuEB2x_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000e6328)
+    #29 _RNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_0B12_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000dc690)
+    #30 _RNSNvYNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_once6vtableB17_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000ddbb0)
+    #31 _RNvXst_NtCskl0Rq2BCHgh_5alloc5boxedINtB5_3BoxDINtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuEp6OutputuNtNtBP_6marker4SendEL_EIBJ_uE9call_onceCs2AO5zJbq5RY_3std <null> (integration-4b35c363de1a1aa5:arm64+0x10018bf38)
+    #32 _RNvNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB7_6Thread3new12thread_start <null> (integration-4b35c363de1a1aa5:arm64+0x10019f380)
+
+  Thread T2 (tid=16142842, running) created by thread T1 at:
+    #0 pthread_create <null> (librustc-nightly_rt.tsan.dylib:arm64+0x2e5a8)
+    #1 _RNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB5_6Thread3new <null> (integration-4b35c363de1a1aa5:arm64+0x10019803c)
+    #2 _RINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB12_ <null> (integration-4b35c363de1a1aa5:arm64+0x100132c14)
+    #3 _RINvMNtNtCs2AO5zJbq5RY_3std6thread7builderNtB3_7Builder15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB1e_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012ffec)
+    #4 _RINvMNtNtCs2AO5zJbq5RY_3std6thread7builderNtB3_7Builder5spawnNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB13_ <null> (integration-4b35c363de1a1aa5:arm64+0x100130110)
+    #5 _RINvNtNtCs2AO5zJbq5RY_3std6thread9functions5spawnNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEBR_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012fea0)
+    #6 _RNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment <null> (integration-4b35c363de1a1aa5:arm64+0x100140848)
+    #7 _RNvCsiVFTNBVan6H_11integrations_17detects_data_race integration.rs:51 (integration-4b35c363de1a1aa5:arm64+0x100003210)
+    #8 _RNCNvCsiVFTNBVan6H_11integration17detects_data_race0B3_ integration.rs:49 (integration-4b35c363de1a1aa5:arm64+0x100002c50)
+    #9 _RNvYNCNvCsiVFTNBVan6H_11integration17detects_data_race0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_onceB6_ function.rs:250 (integration-4b35c363de1a1aa5:arm64+0x100001748)
+    #10 _RNvYFEINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEINtNtNtB9_3ops8function6FnOnceuE9call_onceCsa8tHQQqxeSV_4test <null> (integration-4b35c363de1a1aa5:arm64+0x1000e3664)
+    #11 _RINvCsa8tHQQqxeSV_4test28___rust_begin_short_backtraceINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEFEBQ_EB2_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000252c4)
+    #12 _RNvMs2_NtCsa8tHQQqxeSV_4test5typesNtB5_12RunnableTest3run <null> (integration-4b35c363de1a1aa5:arm64+0x1000f6998)
+    #13 _RNCNvCsa8tHQQqxeSV_4test19run_test_in_process0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002bc8c)
+    #14 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtNtB9_3ops8function6FnOnceuE9call_onceB1d_ <null> (integration-4b35c363de1a1aa5:arm64+0x100073874)
+    #15 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtB11_6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEEB1Z_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b6768)
+    #16 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x1000c1dd8)
+    #17 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwindINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEINtNtNtBP_5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EEB2P_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b59c8)
+    #18 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtBN_6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEEB1L_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000e63a8)
+    #19 _RNvCsa8tHQQqxeSV_4test19run_test_in_process <null> (integration-4b35c363de1a1aa5:arm64+0x10002dafc)
+    #20 _RNCNvCsa8tHQQqxeSV_4test8run_test0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002c8a4)
+    #21 _RNCNvCsa8tHQQqxeSV_4test8run_tests_0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002cc7c)
+    #22 _RINvNtNtCs2AO5zJbq5RY_3std3sys9backtrace28___rust_begin_short_backtraceNCNvCsa8tHQQqxeSV_4test8run_tests_0uEB1b_ <null> (integration-4b35c363de1a1aa5:arm64+0x100037d3c)
+    #23 _RNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00B14_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000dcbd4)
+    #24 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2e_ <null> (integration-4b35c363de1a1aa5:arm64+0x100073804)
+    #25 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EuEB2L_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b6650)
+    #26 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x1000c1dd8)
+    #27 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwinduINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EEB2C_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b5bb4)
+    #28 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EuEB2x_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000e6328)
+    #29 _RNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_0B12_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000dc690)
+    #30 _RNSNvYNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_once6vtableB17_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000ddbb0)
+    #31 _RNvXst_NtCskl0Rq2BCHgh_5alloc5boxedINtB5_3BoxDINtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuEp6OutputuNtNtBP_6marker4SendEL_EIBJ_uE9call_onceCs2AO5zJbq5RY_3std <null> (integration-4b35c363de1a1aa5:arm64+0x10018bf38)
+    #32 _RNvNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB7_6Thread3new12thread_start <null> (integration-4b35c363de1a1aa5:arm64+0x10019f380)
+
+SUMMARY: ThreadSanitizer: data race (integration-4b35c363de1a1aa5:arm64+0x100124cb8) in _RNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0B5_+0xcc
+==================
+==================
+WARNING: ThreadSanitizer: data race (pid=1123)
+  Write of size 8 at 0x000104d79018 by thread T5:
+    #0 _RNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0B5_ <null> (integration-4b35c363de1a1aa5:arm64+0x100124d1c)
+    #1 _RINvNtNtCs2AO5zJbq5RY_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB1d_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012bb04)
+    #2 _RNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00B16_ <null> (integration-4b35c363de1a1aa5:arm64+0x100133314)
+    #3 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2g_ <null> (integration-4b35c363de1a1aa5:arm64+0x10013429c)
+    #4 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EuEB2N_ <null> (integration-4b35c363de1a1aa5:arm64+0x1001368ec)
+    #5 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x100136cf0)
+    #6 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwinduINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EEB2E_ <null> (integration-4b35c363de1a1aa5:arm64+0x1001365f4)
+    #7 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EuEB2z_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012e3a8)
+    #8 _RNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_0B14_ <null> (integration-4b35c363de1a1aa5:arm64+0x100132f98)
+    #9 _RNSNvYNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_once6vtableB19_ <null> (integration-4b35c363de1a1aa5:arm64+0x100139674)
+    #10 _RNvXst_NtCskl0Rq2BCHgh_5alloc5boxedINtB5_3BoxDINtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuEp6OutputuNtNtBP_6marker4SendEL_EIBJ_uE9call_onceCs2AO5zJbq5RY_3std <null> (integration-4b35c363de1a1aa5:arm64+0x10018bf38)
+    #11 _RNvNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB7_6Thread3new12thread_start <null> (integration-4b35c363de1a1aa5:arm64+0x10019f380)
+
+  Previous write of size 8 at 0x000104d79018 by thread T2:
+    #0 _RNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0B5_ <null> (integration-4b35c363de1a1aa5:arm64+0x100124d1c)
+    #1 _RINvNtNtCs2AO5zJbq5RY_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB1d_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012bb04)
+    #2 _RNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00B16_ <null> (integration-4b35c363de1a1aa5:arm64+0x100133314)
+    #3 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2g_ <null> (integration-4b35c363de1a1aa5:arm64+0x10013429c)
+    #4 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EuEB2N_ <null> (integration-4b35c363de1a1aa5:arm64+0x1001368ec)
+    #5 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x100136cf0)
+    #6 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwinduINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EEB2E_ <null> (integration-4b35c363de1a1aa5:arm64+0x1001365f4)
+    #7 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_00EuEB2z_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012e3a8)
+    #8 _RNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_0B14_ <null> (integration-4b35c363de1a1aa5:arm64+0x100132f98)
+    #9 _RNSNvYNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEs_0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_once6vtableB19_ <null> (integration-4b35c363de1a1aa5:arm64+0x100139674)
+    #10 _RNvXst_NtCskl0Rq2BCHgh_5alloc5boxedINtB5_3BoxDINtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuEp6OutputuNtNtBP_6marker4SendEL_EIBJ_uE9call_onceCs2AO5zJbq5RY_3std <null> (integration-4b35c363de1a1aa5:arm64+0x10018bf38)
+    #11 _RNvNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB7_6Thread3new12thread_start <null> (integration-4b35c363de1a1aa5:arm64+0x10019f380)
+
+  Location is global '_RNvNtCs32BUdKNJiCG_10broken_app11concurrency7COUNTER' at 0x000104d79018 (integration-4b35c363de1a1aa5+0x100545018)
+
+  Thread T5 (tid=16142845, running) created by thread T1 at:
+    #0 pthread_create <null> (librustc-nightly_rt.tsan.dylib:arm64+0x2e5a8)
+    #1 _RNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB5_6Thread3new <null> (integration-4b35c363de1a1aa5:arm64+0x10019803c)
+    #2 _RINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB12_ <null> (integration-4b35c363de1a1aa5:arm64+0x100132c14)
+    #3 _RINvMNtNtCs2AO5zJbq5RY_3std6thread7builderNtB3_7Builder15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB1e_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012ffec)
+    #4 _RINvMNtNtCs2AO5zJbq5RY_3std6thread7builderNtB3_7Builder5spawnNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB13_ <null> (integration-4b35c363de1a1aa5:arm64+0x100130110)
+    #5 _RINvNtNtCs2AO5zJbq5RY_3std6thread9functions5spawnNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEBR_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012fea0)
+    #6 _RNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment <null> (integration-4b35c363de1a1aa5:arm64+0x100140848)
+    #7 _RNvCsiVFTNBVan6H_11integrations_17detects_data_race integration.rs:51 (integration-4b35c363de1a1aa5:arm64+0x100003210)
+    #8 _RNCNvCsiVFTNBVan6H_11integration17detects_data_race0B3_ integration.rs:49 (integration-4b35c363de1a1aa5:arm64+0x100002c50)
+    #9 _RNvYNCNvCsiVFTNBVan6H_11integration17detects_data_race0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_onceB6_ function.rs:250 (integration-4b35c363de1a1aa5:arm64+0x100001748)
+    #10 _RNvYFEINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEINtNtNtB9_3ops8function6FnOnceuE9call_onceCsa8tHQQqxeSV_4test <null> (integration-4b35c363de1a1aa5:arm64+0x1000e3664)
+    #11 _RINvCsa8tHQQqxeSV_4test28___rust_begin_short_backtraceINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEFEBQ_EB2_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000252c4)
+    #12 _RNvMs2_NtCsa8tHQQqxeSV_4test5typesNtB5_12RunnableTest3run <null> (integration-4b35c363de1a1aa5:arm64+0x1000f6998)
+    #13 _RNCNvCsa8tHQQqxeSV_4test19run_test_in_process0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002bc8c)
+    #14 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtNtB9_3ops8function6FnOnceuE9call_onceB1d_ <null> (integration-4b35c363de1a1aa5:arm64+0x100073874)
+    #15 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtB11_6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEEB1Z_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b6768)
+    #16 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x1000c1dd8)
+    #17 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwindINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEINtNtNtBP_5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EEB2P_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b59c8)
+    #18 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtBN_6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEEB1L_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000e63a8)
+    #19 _RNvCsa8tHQQqxeSV_4test19run_test_in_process <null> (integration-4b35c363de1a1aa5:arm64+0x10002dafc)
+    #20 _RNCNvCsa8tHQQqxeSV_4test8run_test0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002c8a4)
+    #21 _RNCNvCsa8tHQQqxeSV_4test8run_tests_0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002cc7c)
+    #22 _RINvNtNtCs2AO5zJbq5RY_3std3sys9backtrace28___rust_begin_short_backtraceNCNvCsa8tHQQqxeSV_4test8run_tests_0uEB1b_ <null> (integration-4b35c363de1a1aa5:arm64+0x100037d3c)
+    #23 _RNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00B14_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000dcbd4)
+    #24 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2e_ <null> (integration-4b35c363de1a1aa5:arm64+0x100073804)
+    #25 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EuEB2L_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b6650)
+    #26 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x1000c1dd8)
+    #27 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwinduINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EEB2C_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b5bb4)
+    #28 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EuEB2x_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000e6328)
+    #29 _RNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_0B12_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000dc690)
+    #30 _RNSNvYNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_once6vtableB17_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000ddbb0)
+    #31 _RNvXst_NtCskl0Rq2BCHgh_5alloc5boxedINtB5_3BoxDINtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuEp6OutputuNtNtBP_6marker4SendEL_EIBJ_uE9call_onceCs2AO5zJbq5RY_3std <null> (integration-4b35c363de1a1aa5:arm64+0x10018bf38)
+    #32 _RNvNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB7_6Thread3new12thread_start <null> (integration-4b35c363de1a1aa5:arm64+0x10019f380)
+
+  Thread T2 (tid=16142842, running) created by thread T1 at:
+    #0 pthread_create <null> (librustc-nightly_rt.tsan.dylib:arm64+0x2e5a8)
+    #1 _RNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB5_6Thread3new <null> (integration-4b35c363de1a1aa5:arm64+0x10019803c)
+    #2 _RINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB12_ <null> (integration-4b35c363de1a1aa5:arm64+0x100132c14)
+    #3 _RINvMNtNtCs2AO5zJbq5RY_3std6thread7builderNtB3_7Builder15spawn_uncheckedNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB1e_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012ffec)
+    #4 _RINvMNtNtCs2AO5zJbq5RY_3std6thread7builderNtB3_7Builder5spawnNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEB13_ <null> (integration-4b35c363de1a1aa5:arm64+0x100130110)
+    #5 _RINvNtNtCs2AO5zJbq5RY_3std6thread9functions5spawnNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0uEBR_ <null> (integration-4b35c363de1a1aa5:arm64+0x10012fea0)
+    #6 _RNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment <null> (integration-4b35c363de1a1aa5:arm64+0x100140848)
+    #7 _RNvCsiVFTNBVan6H_11integrations_17detects_data_race integration.rs:51 (integration-4b35c363de1a1aa5:arm64+0x100003210)
+    #8 _RNCNvCsiVFTNBVan6H_11integration17detects_data_race0B3_ integration.rs:49 (integration-4b35c363de1a1aa5:arm64+0x100002c50)
+    #9 _RNvYNCNvCsiVFTNBVan6H_11integration17detects_data_race0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_onceB6_ function.rs:250 (integration-4b35c363de1a1aa5:arm64+0x100001748)
+    #10 _RNvYFEINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEINtNtNtB9_3ops8function6FnOnceuE9call_onceCsa8tHQQqxeSV_4test <null> (integration-4b35c363de1a1aa5:arm64+0x1000e3664)
+    #11 _RINvCsa8tHQQqxeSV_4test28___rust_begin_short_backtraceINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEFEBQ_EB2_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000252c4)
+    #12 _RNvMs2_NtCsa8tHQQqxeSV_4test5typesNtB5_12RunnableTest3run <null> (integration-4b35c363de1a1aa5:arm64+0x1000f6998)
+    #13 _RNCNvCsa8tHQQqxeSV_4test19run_test_in_process0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002bc8c)
+    #14 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtNtB9_3ops8function6FnOnceuE9call_onceB1d_ <null> (integration-4b35c363de1a1aa5:arm64+0x100073874)
+    #15 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtB11_6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEEB1Z_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b6768)
+    #16 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x1000c1dd8)
+    #17 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwindINtNtCsh0mtZ53t14r_4core6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEINtNtNtBP_5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EEB2P_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b59c8)
+    #18 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNvCsa8tHQQqxeSV_4test19run_test_in_process0EINtNtBN_6result6ResultuNtNtCskl0Rq2BCHgh_5alloc6string6StringEEB1L_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000e63a8)
+    #19 _RNvCsa8tHQQqxeSV_4test19run_test_in_process <null> (integration-4b35c363de1a1aa5:arm64+0x10002dafc)
+    #20 _RNCNvCsa8tHQQqxeSV_4test8run_test0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002c8a4)
+    #21 _RNCNvCsa8tHQQqxeSV_4test8run_tests_0B3_ <null> (integration-4b35c363de1a1aa5:arm64+0x10002cc7c)
+    #22 _RINvNtNtCs2AO5zJbq5RY_3std3sys9backtrace28___rust_begin_short_backtraceNCNvCsa8tHQQqxeSV_4test8run_tests_0uEB1b_ <null> (integration-4b35c363de1a1aa5:arm64+0x100037d3c)
+    #23 _RNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00B14_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000dcbd4)
+    #24 _RNvXsn_NtNtCsh0mtZ53t14r_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2e_ <null> (integration-4b35c363de1a1aa5:arm64+0x100073804)
+    #25 _RINvNvNtCs2AO5zJbq5RY_3std9panicking12catch_unwind7do_callINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EuEB2L_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b6650)
+    #26 __rust_try <null> (integration-4b35c363de1a1aa5:arm64+0x1000c1dd8)
+    #27 _RINvNtCs2AO5zJbq5RY_3std9panicking12catch_unwinduINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EEB2C_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000b5bb4)
+    #28 _RINvNtCs2AO5zJbq5RY_3std5panic12catch_unwindINtNtNtCsh0mtZ53t14r_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB4_6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_00EuEB2x_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000e6328)
+    #29 _RNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_0B12_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000dc690)
+    #30 _RNSNvYNCINvNtNtCs2AO5zJbq5RY_3std6thread9lifecycle15spawn_uncheckedNCNvCsa8tHQQqxeSV_4test8run_tests_0uEs_0INtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuE9call_once6vtableB17_ <null> (integration-4b35c363de1a1aa5:arm64+0x1000ddbb0)
+    #31 _RNvXst_NtCskl0Rq2BCHgh_5alloc5boxedINtB5_3BoxDINtNtNtCsh0mtZ53t14r_4core3ops8function6FnOnceuEp6OutputuNtNtBP_6marker4SendEL_EIBJ_uE9call_onceCs2AO5zJbq5RY_3std <null> (integration-4b35c363de1a1aa5:arm64+0x10018bf38)
+    #32 _RNvNvMs0_NtNtNtCs2AO5zJbq5RY_3std3sys6thread4unixNtB7_6Thread3new12thread_start <null> (integration-4b35c363de1a1aa5:arm64+0x10019f380)
+
+SUMMARY: ThreadSanitizer: data race (integration-4b35c363de1a1aa5:arm64+0x100124d1c) in _RNCNvNtCs32BUdKNJiCG_10broken_app11concurrency14race_increment0B5_+0x130
+==================
+
+thread 'detects_data_race' (16142841) panicked at tests/integration.rs:52:5:
+assertion `left == right` failed
+  left: 40888
+ right: 400000
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test detects_data_race ... FAILED
+
+failures:
+
+failures:
+    detects_data_race
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.20s
+
+ThreadSanitizer: reported 2 warnings
+error: test failed, to rerun pass `--test integration`
+
+Caused by:
+  process didn't exit successfully: `/Users/zetta/RustroverProjects/ya_pr/iter_5/broken-app/target/aarch64-apple-darwin/debug/deps/integration-4b35c363de1a1aa5 detects_data_race --nocapture` (signal: 6, SIGABRT: process abort signal)

@@ -1,0 +1,9 @@
+sum_even: 41ns
+slow_fib: 6.140334ms
+slow_dedup: 7.362958ms
+sum_even: 42ns
+slow_fib: 5.427125ms
+slow_dedup: 7.331ms
+sum_even: 0ns
+slow_fib: 5.214ms
+slow_dedup: 7.157458ms
