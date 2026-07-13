@@ -1,0 +1,132 @@
+   Compiling broken-app v0.1.0 (/Users/zetta/RustroverProjects/ya_pr/iter_5/broken-app)
+    Finished `bench` profile [optimized] target(s) in 1.33s
+     Running benches/criterion.rs (target/release/deps/criterion-feb3a07fa773db47)
+Gnuplot not found, using plotters backend
+Benchmarking sum_even/10000
+Benchmarking sum_even/10000: Warming up for 3.0000 s
+Benchmarking sum_even/10000: Collecting 100 samples in estimated 5.0049 s (3.9M iterations)
+Benchmarking sum_even/10000: Analyzing
+sum_even/10000          time:   [1.2975 µs 1.3111 µs 1.3281 µs]
+                        thrpt:  [7.5293 Gelem/s 7.6273 Gelem/s 7.7071 Gelem/s]
+                 change:
+                        time:   [-10.246% -8.6089% -7.0893%] (p = 0.00 < 0.05)
+                        thrpt:  [+7.6303% +9.4199% +11.416%]
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+Benchmarking sum_even/100000
+Benchmarking sum_even/100000: Warming up for 3.0000 s
+Benchmarking sum_even/100000: Collecting 100 samples in estimated 5.0644 s (379k iterations)
+Benchmarking sum_even/100000: Analyzing
+sum_even/100000         time:   [13.375 µs 13.463 µs 13.573 µs]
+                        thrpt:  [7.3678 Gelem/s 7.4279 Gelem/s 7.4766 Gelem/s]
+                 change:
+                        time:   [-7.4240% -6.2937% -5.2820%] (p = 0.00 < 0.05)
+                        thrpt:  [+5.5765% +6.7164% +8.0193%]
+                        Performance has improved.
+Found 8 outliers among 100 measurements (8.00%)
+  2 (2.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+Benchmarking sum_even/1000000
+Benchmarking sum_even/1000000: Warming up for 3.0000 s
+Benchmarking sum_even/1000000: Collecting 100 samples in estimated 5.4871 s (40k iterations)
+Benchmarking sum_even/1000000: Analyzing
+sum_even/1000000        time:   [135.50 µs 136.30 µs 137.34 µs]
+                        thrpt:  [7.2813 Gelem/s 7.3367 Gelem/s 7.3800 Gelem/s]
+                 change:
+                        time:   [-0.1639% +0.5236% +1.2167%] (p = 0.14 > 0.05)
+                        thrpt:  [-1.2021% -0.5209% +0.1642%]
+                        No change in performance detected.
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+
+Benchmarking slow_fib/20
+Benchmarking slow_fib/20: Warming up for 3.0000 s
+Benchmarking slow_fib/20: Collecting 100 samples in estimated 5.0000 s (850M iterations)
+Benchmarking slow_fib/20: Analyzing
+slow_fib/20             time:   [5.7923 ns 5.8317 ns 5.8710 ns]
+                        change: [-99.967% -99.967% -99.967%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking slow_fib/28
+Benchmarking slow_fib/28: Warming up for 3.0000 s
+Benchmarking slow_fib/28: Collecting 100 samples in estimated 5.0000 s (578M iterations)
+Benchmarking slow_fib/28: Analyzing
+slow_fib/28             time:   [8.1155 ns 8.1715 ns 8.2319 ns]
+                        change: [-99.999% -99.999% -99.999%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Benchmarking slow_fib/32
+Benchmarking slow_fib/32: Warming up for 3.0000 s
+Benchmarking slow_fib/32: Collecting 100 samples in estimated 5.0000 s (538M iterations)
+Benchmarking slow_fib/32: Analyzing
+slow_fib/32             time:   [9.0839 ns 9.1388 ns 9.1903 ns]
+                        change: [-100.000% -100.000% -100.000%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking slow_fib/36
+Benchmarking slow_fib/36: Warming up for 3.0000 s
+Benchmarking slow_fib/36: Collecting 100 samples in estimated 5.0000 s (478M iterations)
+Benchmarking slow_fib/36: Analyzing
+slow_fib/36             time:   [10.131 ns 10.238 ns 10.372 ns]
+                        change: [-100.000% -100.000% -100.000%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+
+Benchmarking slow_dedup/1000
+Benchmarking slow_dedup/1000: Warming up for 3.0000 s
+Benchmarking slow_dedup/1000: Collecting 100 samples in estimated 5.0196 s (328k iterations)
+Benchmarking slow_dedup/1000: Analyzing
+slow_dedup/1000         time:   [14.441 µs 14.465 µs 14.488 µs]
+                        thrpt:  [69.022 Melem/s 69.133 Melem/s 69.246 Melem/s]
+                 change:
+                        time:   [-95.789% -95.742% -95.702%] (p = 0.00 < 0.05)
+                        thrpt:  [+2226.6% +2248.7% +2274.5%]
+                        Performance has improved.
+Found 9 outliers among 100 measurements (9.00%)
+  2 (2.00%) high mild
+  7 (7.00%) high severe
+Benchmarking slow_dedup/5000
+Benchmarking slow_dedup/5000: Warming up for 3.0000 s
+Benchmarking slow_dedup/5000: Collecting 100 samples in estimated 5.2688 s (71k iterations)
+Benchmarking slow_dedup/5000: Analyzing
+slow_dedup/5000         time:   [72.130 µs 72.271 µs 72.419 µs]
+                        thrpt:  [69.043 Melem/s 69.184 Melem/s 69.320 Melem/s]
+                 change:
+                        time:   [-99.088% -99.081% -99.076%] (p = 0.00 < 0.05)
+                        thrpt:  [+10718% +10786% +10867%]
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking slow_dedup/10000
+Benchmarking slow_dedup/10000: Warming up for 3.0000 s
+Benchmarking slow_dedup/10000: Collecting 100 samples in estimated 5.5510 s (35k iterations)
+Benchmarking slow_dedup/10000: Analyzing
+slow_dedup/10000        time:   [152.58 µs 154.71 µs 157.26 µs]
+                        thrpt:  [63.590 Melem/s 64.639 Melem/s 65.539 Melem/s]
+                 change:
+                        time:   [-99.519% -99.513% -99.506%] (p = 0.00 < 0.05)
+                        thrpt:  [+20161% +20414% +20673%]
+                        Performance has improved.
+Found 7 outliers among 100 measurements (7.00%)
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+Benchmarking slow_dedup/20000
+Benchmarking slow_dedup/20000: Warming up for 3.0000 s
+Benchmarking slow_dedup/20000: Collecting 100 samples in estimated 6.5101 s (20k iterations)
+Benchmarking slow_dedup/20000: Analyzing
+slow_dedup/20000        time:   [316.37 µs 320.88 µs 326.47 µs]
+                        thrpt:  [61.261 Melem/s 62.328 Melem/s 63.216 Melem/s]
+                 change:
+                        time:   [-99.755% -99.753% -99.750%] (p = 0.00 < 0.05)
+                        thrpt:  [+39844% +40327% +40712%]
+                        Performance has improved.
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+

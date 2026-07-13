@@ -16,22 +16,32 @@ pub fn leak_buffer(input: &[u8]) -> usize {
     input.iter().filter(|&&x| x != 0).count()
 }
 
-/// Небрежная нормализация строки: удаляем пробелы и приводим к нижнему регистру,
-/// но игнорируем повторяющиеся пробелы/табуляции внутри текста.
+/// Удаляет пробелы и приводит к нижнему регистру.
+/// Раньше `replace(' ', "")` и `to_lowercase()` шли по строке отдельно, каждый
+/// раз аллоцируя новую `String`. Теперь один проход по `chars()` и одна
+/// аллокация на итоговый `collect()`.
 pub fn normalize(input: &str) -> String {
-    input.replace(' ', "").to_lowercase()
+    input
+        .chars()
+        .filter(|&c| c != ' ')
+        .flat_map(char::to_lowercase)
+        .collect()
 }
 
 /// Среднее по положительным элементам среза.
-/// Раньше делили сумму всех элементов на количество всех элементов, а не
-/// только положительных (логическая ошибка). Теперь фильтруем перед подсчётом.
+/// Раньше собирали отфильтрованные значения в промежуточный `Vec` только
+/// затем, чтобы посчитать их сумму и длину (лишняя аллокация и лишний проход).
+/// Теперь сумма и количество считаются за один проход через `fold`, без
+/// аллокации.
 pub fn average_positive(values: &[i64]) -> f64 {
-    let positive: Vec<i64> = values.iter().copied().filter(|v| *v > 0).collect();
-    if positive.is_empty() {
+    let (sum, count) = values
+        .iter()
+        .filter(|&&v| v > 0)
+        .fold((0i64, 0u32), |(sum, count), v| (sum + v, count + 1));
+    if count == 0 {
         return 0.0;
     }
-    let sum: i64 = positive.iter().sum();
-    sum as f64 / positive.len() as f64
+    sum as f64 / count as f64
 }
 
 /// Раньше читало значение через сырой указатель после `Box::from_raw`

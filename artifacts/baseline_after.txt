@@ -1,0 +1,12 @@
+   Compiling broken-app v0.1.0 (/Users/zetta/RustroverProjects/ya_pr/iter_5/broken-app)
+    Finished `bench` profile [optimized] target(s) in 0.73s
+     Running benches/baseline.rs (target/release/deps/baseline-fc36d04fa5e4bd11)
+sum_even: 25.292µs
+slow_fib: 41ns
+slow_dedup: 307.208µs
+sum_even: 28.917µs
+slow_fib: 0ns
+slow_dedup: 229.583µs
+sum_even: 28.292µs
+slow_fib: 42ns
+slow_dedup: 217.959µs
